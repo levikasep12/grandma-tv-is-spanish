@@ -18,6 +18,11 @@ from pathlib import Path
 
 # The entry: all-caps grandma texting, a tech mishap, the mandatory
 # you-look-thin, and a Sunday summons with Tupperware, in one line.
+# Beat by beat: the caps say she thinks texting needs volume; the
+# Spanish TV is a mishap she caused and cannot undo; "you look
+# thin" arrives from nowhere, as it always does; and the Tupperware
+# order implies leftovers are already packed with your name on them.
+# Nothing explains the joke, because grandma never would.
 LINE = (
     "HELLO DEAR, IT'S GRANDMA. I pressed something and the TV is "
     "Spanish now. You look thin. Come Sunday. Bring Tupperware."
